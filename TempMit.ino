@@ -479,7 +479,7 @@ void adjustLcdBright()
       analogWrite(lcdPin, 50);
     }
   }
-  else if (millis() - lastPress >= 1*60*1000L)
+  else if (millis() - lastPress >= 30*60*1000L)
   {
     if(lastLcd != 0)
     {
