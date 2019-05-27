@@ -310,6 +310,11 @@ void checkButton()
   if(pressed)
   {
     lastPress = millis();
+    if(lastLcd < 50)
+    {
+      adjustLcdBright();
+      return;
+    }
     //lcd.clear();lcd.print("Pressed");
     showMenu();
     int old = menu;
@@ -525,6 +530,3 @@ void loadSettings()
   i += sizeof(autoOff);
 
 }
-
-
-
